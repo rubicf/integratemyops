@@ -94,9 +94,11 @@ img { max-width: 100%; height: auto; display: block; }
   font-size: 1.15rem;
   letter-spacing: -0.02em;
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 0.35rem;
 }
+.logo picture { flex-shrink: 0; margin-right: 0.2rem; }
+.logo img { display: block; width: 2rem; height: 2rem; }
 .logo span { color: var(--muted); font-weight: 500; font-size: 0.85em; }
 .nav {
   display: flex;
